@@ -506,7 +506,7 @@ button {
     <div class='topbar-meta'>
 
       <a class='doc-link'
-         href='https://alishgc.com.np/blog/esp32-traffic-light'
+         href='https://alishgc.com.np/blog/esp32-traffic-light-system'
          target='_blank'
          rel='noopener noreferrer'>
         [Blog]
@@ -717,10 +717,10 @@ button {
 
     <div class='site-footer-links'>
 
-      <a href='https://alishgc.com.np/blog/esp32-traffic-light'
+      <a href='https://alishgc.com.np/blog/esp32-traffic-light-system/'
          target='_blank'
          rel='noopener noreferrer'>
-        alishgc.com.np/blog/esp32-traffic-light
+        alishgc.com.np/blog/esp32-traffic-light-system
       </a>
 
     </div>
